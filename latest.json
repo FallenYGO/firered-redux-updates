@@ -81,12 +81,20 @@
         "Plugins/Redux Trainer Fairness/002 Fairness.rb",
         "Plugins/Redux Trainer Fairness/meta.txt"
       ]
+    },
+    {
+      "from": "0.3.0",
+      "version": "0.3.1",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.1/Redux-0.3.0-to-0.3.1.zip",
+      "sha256": "609099d81f6f862c02dcc6355d295e4644cbea5918473a920aae7f37cf91b688",
+      "bytes": 1368276,
+      "notes": "Added an new EXP All option in the options menu"
     }
   ],
-  "from": "0.3.0",
-  "version": "0.3.1",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.1/Redux-0.3.0-to-0.3.1.zip",
-  "sha256": "609099d81f6f862c02dcc6355d295e4644cbea5918473a920aae7f37cf91b688",
-  "bytes": 1368276,
-  "notes": "Added an new EXP All option in the options menu"
+  "from": "0.3.1",
+  "version": "0.3.2",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.2/Redux-0.3.1-to-0.3.2.zip",
+  "sha256": "057b9cd583cb7147899263490ac5befe1b5a47a4267c9d09a1a453a0d0dfc7e2",
+  "bytes": 1380751,
+  "notes": "Added Free Play Mode for Competitive battling and overall fun and gave everyone a debug menu that most developers have minus some features of course"
 }
