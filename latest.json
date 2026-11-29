@@ -68,17 +68,25 @@
         "Plugins/FireRed Advanced AI/009_ForwardPlanning.rb",
         "Plugins/FireRed Advanced AI/meta.txt"
       ]
+    },
+    {
+      "from": "0.2.5",
+      "version": "0.3.0",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.0/Redux-0.2.5-to-0.3.0.zip",
+      "sha256": "c3be0b109c19423e71d0f099d44223921ec6bc86b9c4a78fc1cbed53e3838aca",
+      "bytes": 1965085,
+      "notes": "v0.3 – The Kanto Overhaul: Introducing Redux Online multiplayer, PvP and trading, completely revamped trainers and wild encounters, expanded RBIE, all nine generations of obtainable Pokémon, updated typings, new Mega Evolutions, an expanded Mega Stone Exchange, and a redesigned Champion's Oath challenge.",
+      "delete": [
+        "Plugins/Redux Trainer Fairness/001 Stage Data.rb",
+        "Plugins/Redux Trainer Fairness/002 Fairness.rb",
+        "Plugins/Redux Trainer Fairness/meta.txt"
+      ]
     }
   ],
-  "from": "0.2.5",
-  "version": "0.3.0",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.0/Redux-0.2.5-to-0.3.0.zip",
-  "sha256": "c3be0b109c19423e71d0f099d44223921ec6bc86b9c4a78fc1cbed53e3838aca",
-  "bytes": 1965085,
-  "notes": "v0.3 – The Kanto Overhaul: Introducing Redux Online multiplayer, PvP and trading, completely revamped trainers and wild encounters, expanded RBIE, all nine generations of obtainable Pokémon, updated typings, new Mega Evolutions, an expanded Mega Stone Exchange, and a redesigned Champion's Oath challenge.",
-  "delete": [
-    "Plugins/Redux Trainer Fairness/001 Stage Data.rb",
-    "Plugins/Redux Trainer Fairness/002 Fairness.rb",
-    "Plugins/Redux Trainer Fairness/meta.txt"
-  ]
+  "from": "0.3.0",
+  "version": "0.3.1",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.1/Redux-0.3.0-to-0.3.1.zip",
+  "sha256": "609099d81f6f862c02dcc6355d295e4644cbea5918473a920aae7f37cf91b688",
+  "bytes": 1368276,
+  "notes": "Added an new EXP All option in the options menu"
 }
