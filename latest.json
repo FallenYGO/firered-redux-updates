@@ -113,12 +113,20 @@
       "sha256": "aa112d42eb278c49aea59fb0e81f8bdddc3db98a5b6146d4534d8328541d7471",
       "bytes": 1380003,
       "notes": "minor updates to free play"
+    },
+    {
+      "from": "0.3.4",
+      "version": "0.3.5",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.5/Redux-0.3.4-to-0.3.5.zip",
+      "sha256": "fcbf431486506b94594ede8c832d0445f1484d05aa482fe775367c47d98f87e3",
+      "bytes": 1231795,
+      "notes": "Hotfix for online disconnection issues"
     }
   ],
-  "from": "0.3.4",
-  "version": "0.3.5",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.5/Redux-0.3.4-to-0.3.5.zip",
-  "sha256": "fcbf431486506b94594ede8c832d0445f1484d05aa482fe775367c47d98f87e3",
-  "bytes": 1231795,
-  "notes": "Hotfix for online disconnection issues"
+  "from": "0.3.5",
+  "version": "0.3.6",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.6/Redux-0.3.5-to-0.3.6.zip",
+  "sha256": "36957220772d223bcf38815fb43fba0854043948ee8a9056672f61fdf8dad647",
+  "bytes": 1226926,
+  "notes": "Back button disconnect online fix"
 }
