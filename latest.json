@@ -97,12 +97,20 @@
       "sha256": "057b9cd583cb7147899263490ac5befe1b5a47a4267c9d09a1a453a0d0dfc7e2",
       "bytes": 1380751,
       "notes": "Added Free Play Mode for Competitive battling and overall fun and gave everyone a debug menu that most developers have minus some features of course"
+    },
+    {
+      "from": "0.3.2",
+      "version": "0.3.3",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.3/Redux-0.3.2-to-0.3.3.zip",
+      "sha256": "0211551207fa993db1499ca4619de358febf3a3747e9ad56bed89729fa980620",
+      "bytes": 1224305,
+      "notes": "Fixed the Mega Evolution animation from glitching out when Ericka Mega Evolves her Victreebel"
     }
   ],
-  "from": "0.3.2",
-  "version": "0.3.3",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.3/Redux-0.3.2-to-0.3.3.zip",
-  "sha256": "0211551207fa993db1499ca4619de358febf3a3747e9ad56bed89729fa980620",
-  "bytes": 1224305,
-  "notes": "Fixed the Mega Evolution animation from glitching out when Ericka Mega Evolves her Victreebel"
+  "from": "0.3.3",
+  "version": "0.3.4",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.4/Redux-0.3.3-to-0.3.4.zip",
+  "sha256": "aa112d42eb278c49aea59fb0e81f8bdddc3db98a5b6146d4534d8328541d7471",
+  "bytes": 1380003,
+  "notes": "minor updates to free play"
 }
