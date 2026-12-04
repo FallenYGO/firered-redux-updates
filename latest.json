@@ -121,12 +121,27 @@
       "sha256": "fcbf431486506b94594ede8c832d0445f1484d05aa482fe775367c47d98f87e3",
       "bytes": 1231795,
       "notes": "Hotfix for online disconnection issues"
+    },
+    {
+      "from": "0.3.5",
+      "version": "0.3.6",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.6/Redux-0.3.5-to-0.3.6.zip",
+      "sha256": "36957220772d223bcf38815fb43fba0854043948ee8a9056672f61fdf8dad647",
+      "bytes": 1226926,
+      "notes": "Back button disconnect online fix"
     }
   ],
-  "from": "0.3.5",
-  "version": "0.3.6",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.3.6/Redux-0.3.5-to-0.3.6.zip",
-  "sha256": "36957220772d223bcf38815fb43fba0854043948ee8a9056672f61fdf8dad647",
-  "bytes": 1226926,
-  "notes": "Back button disconnect online fix"
+  "from": "0.3.6",
+  "version": "0.4.0",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/patch-v0.4.0/Redux-0.3.6-to-0.4.0.zip",
+  "sha256": "b349f120d8955693f77281074952c990a79ae85e8f06ddaff9e6fa6d224f07f4",
+  "bytes": 23245307,
+  "notes": "Pokémon Rebirth v0.4.0: Major Pokémon rebalancing, updated typings, abilities, stats, learnsets and evolution requirements, alternative trade evolutions, Linking Cord support, dedicated evolution item shops, expanded wild encounters, official and custom Mega Evolution adjustments, restricted player Debug Menu, competitive team builder, reward-free practice battles, online competitive team support, graphical fixes, and official rebranding from FireRed Redux to Pokémon Rebirth.",
+  "delete": [
+    "Plugins/FireRed Free Play Mode/001 Free Play.rb",
+    "Plugins/FireRed Free Play Mode/meta.txt",
+    "Plugins/FireRed Multi-Save System/001 Multi-Save.rb",
+    "Plugins/FireRed Multi-Save System/002 Load Screen.rb",
+    "Plugins/FireRed Multi-Save System/meta.txt"
+  ]
 }
