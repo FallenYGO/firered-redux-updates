@@ -1,9 +1,20 @@
 {
   "engine": "v22",
-  "from": "0.0.0",
-  "version": "0.0.1",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/v22-patch-v0.0.1/Redux-0.0.0-to-0.0.1.zip",
-  "sha256": "f64c7e01e8ac48092e49b06e38b3282330bfbf6160bc367d8db4a3ce8931b84f",
-  "bytes": 250091,
-  "notes": "testing quick live update"
+  "history": [
+    {
+      "engine": "v22",
+      "from": "0.0.0",
+      "version": "0.0.1",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/v22-patch-v0.0.1/Redux-0.0.0-to-0.0.1.zip",
+      "sha256": "f64c7e01e8ac48092e49b06e38b3282330bfbf6160bc367d8db4a3ce8931b84f",
+      "bytes": 250091,
+      "notes": "testing quick live update"
+    }
+  ],
+  "from": "0.0.1",
+  "version": "0.0.2",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/v22-patch-v0.0.2/Redux-0.0.1-to-0.0.2.zip",
+  "sha256": "8d13d04ba60b11ecc482ab715d36fd1ea6189a0f6a075cc3568909150b033bb8",
+  "bytes": 87926,
+  "notes": "changed Seviper from Poison/Dragon back to pure Poison"
 }
