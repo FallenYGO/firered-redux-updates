@@ -1,5 +1,9 @@
 {
   "engine": "v22",
-  "status": "no_update",
-  "version": "0.0.0"
+  "from": "0.0.0",
+  "version": "0.0.1",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/v22-patch-v0.0.1/Redux-0.0.0-to-0.0.1.zip",
+  "sha256": "f64c7e01e8ac48092e49b06e38b3282330bfbf6160bc367d8db4a3ce8931b84f",
+  "bytes": 250091,
+  "notes": "testing quick live update"
 }
