@@ -1,1 +1,9 @@
-{"engine":"epoch-v21.1","status":"no_update","version":"1.0.0"}
+{
+  "engine": "epoch-v21.1",
+  "from": "1.0.0",
+  "version": "1.0.1",
+  "patch_url": "https://raw.githubusercontent.com/FallenYGO/firered-redux-updates/126dc813a2ecb255962f4b709159079811a7effa/patches/Epoch-1.0.0-to-1.0.1.zip",
+  "sha256": "1e69942c6b38ae734a2fb8a64d68cb93afe443c8106a07ac8a42410760d78884",
+  "bytes": 1181,
+  "notes": "Buneary and Lopunny have new ability options. Use the Ability Vial to choose one. Mega Lopunny keeps Scrappy."
+}
