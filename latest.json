@@ -27,12 +27,21 @@
       "sha256": "20c0006238adb9859bef41cc4614fce22bb8a9e5ff62b823fac3aa459f5c1800",
       "bytes": 89321,
       "notes": "Added Insanity Mode with reworked teams for all 18 Type Masters, Elite Four and Champion, smarter battle AI, progressive level caps, move and ability restrictions, evolution eligibility checks and anti-exploit measures. Updated Hard Mode to restrict the Move Relearner to level-appropriate moves. Fixed and completely reworked Pickup with 67 obtainable items across 10 level brackets."
+    },
+    {
+      "engine": "epoch-v21.1",
+      "from": "1.0.3",
+      "version": "1.0.4",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.4/Epoch-1.0.3-to-1.0.4.zip",
+      "sha256": "a3d4a14a7168a5a8b1d78052abecd4033e3e10af8b078ec2b9e882758bf08188",
+      "bytes": 50077188,
+      "notes": "Added Max Raid Battles and postgame Dynamax Adventures, new Legendary battle introductions and extended HP bars, Moltres on Victory Road, an optional Raid-style battle HUD, 792 selectable trainer entries, expanded Pokémon Summary pages for Mega Evolution, Z-Moves, Dynamax and Terastallization, improved outdoor lighting and various battle system compatibility updates."
     }
   ],
-  "from": "1.0.3",
-  "version": "1.0.4",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.4/Epoch-1.0.3-to-1.0.4.zip",
-  "sha256": "a3d4a14a7168a5a8b1d78052abecd4033e3e10af8b078ec2b9e882758bf08188",
-  "bytes": 50077188,
-  "notes": "Added Max Raid Battles and postgame Dynamax Adventures, new Legendary battle introductions and extended HP bars, Moltres on Victory Road, an optional Raid-style battle HUD, 792 selectable trainer entries, expanded Pokémon Summary pages for Mega Evolution, Z-Moves, Dynamax and Terastallization, improved outdoor lighting and various battle system compatibility updates."
+  "from": "1.0.4",
+  "version": "1.0.5",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.5/Epoch-1.0.4-to-1.0.5.zip",
+  "sha256": "295909c24ffe4c62625dba930777f2087722bb531cb146a85b1912e5ac4625dd",
+  "bytes": 13944,
+  "notes": "Fixed the missing Battle HUD option in the Options menu and restored the updated Z-Move and Terastallization summary pages, including Z-Move power comparisons, Z-Status bonuses and offensive and defensive Tera matchups."
 }
