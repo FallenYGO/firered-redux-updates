@@ -1,9 +1,20 @@
 {
   "engine": "epoch-v21.1",
-  "from": "1.0.0",
-  "version": "1.0.1",
-  "patch_url": "https://raw.githubusercontent.com/FallenYGO/firered-redux-updates/126dc813a2ecb255962f4b709159079811a7effa/patches/Epoch-1.0.0-to-1.0.1.zip",
-  "sha256": "1e69942c6b38ae734a2fb8a64d68cb93afe443c8106a07ac8a42410760d78884",
-  "bytes": 1181,
-  "notes": "Buneary and Lopunny have new ability options. Use the Ability Vial to choose one. Mega Lopunny keeps Scrappy."
+  "history": [
+    {
+      "engine": "epoch-v21.1",
+      "from": "1.0.0",
+      "version": "1.0.1",
+      "patch_url": "https://raw.githubusercontent.com/FallenYGO/firered-redux-updates/126dc813a2ecb255962f4b709159079811a7effa/patches/Epoch-1.0.0-to-1.0.1.zip",
+      "sha256": "1e69942c6b38ae734a2fb8a64d68cb93afe443c8106a07ac8a42410760d78884",
+      "bytes": 1181,
+      "notes": "Buneary and Lopunny have new ability options. Use the Ability Vial to choose one. Mega Lopunny keeps Scrappy."
+    }
+  ],
+  "from": "1.0.1",
+  "version": "1.0.2",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.2/Epoch-1.0.1-to-1.0.2.zip",
+  "sha256": "6b3b52c7ac0b140881193a1c687ce4c7a135173ea3ca389704cc140d4ad37ab0",
+  "bytes": 641044046,
+  "notes": "Fixed an issue where Yamper's Ball Fetch could crash the game after a failed capture. Fixed Synchronize crashing battles when reflecting Drowsy or Frostbite, including G-Max Befuddle. Fixed an issue that could duplicate Master Balls."
 }
