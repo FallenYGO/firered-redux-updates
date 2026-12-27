@@ -9,12 +9,21 @@
       "sha256": "1e69942c6b38ae734a2fb8a64d68cb93afe443c8106a07ac8a42410760d78884",
       "bytes": 1181,
       "notes": "Buneary and Lopunny have new ability options. Use the Ability Vial to choose one. Mega Lopunny keeps Scrappy."
+    },
+    {
+      "engine": "epoch-v21.1",
+      "from": "1.0.1",
+      "version": "1.0.2",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.2/Epoch-1.0.1-to-1.0.2.zip",
+      "sha256": "6b3b52c7ac0b140881193a1c687ce4c7a135173ea3ca389704cc140d4ad37ab0",
+      "bytes": 641044046,
+      "notes": "Fixed an issue where Yamper's Ball Fetch could crash the game after a failed capture. Fixed Synchronize crashing battles when reflecting Drowsy or Frostbite, including G-Max Befuddle. Fixed an issue that could duplicate Master Balls."
     }
   ],
-  "from": "1.0.1",
-  "version": "1.0.2",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.2/Epoch-1.0.1-to-1.0.2.zip",
-  "sha256": "6b3b52c7ac0b140881193a1c687ce4c7a135173ea3ca389704cc140d4ad37ab0",
-  "bytes": 641044046,
-  "notes": "Fixed an issue where Yamper's Ball Fetch could crash the game after a failed capture. Fixed Synchronize crashing battles when reflecting Drowsy or Frostbite, including G-Max Befuddle. Fixed an issue that could duplicate Master Balls."
+  "from": "1.0.2",
+  "version": "1.0.3",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.3/Epoch-1.0.2-to-1.0.3.zip",
+  "sha256": "20c0006238adb9859bef41cc4614fce22bb8a9e5ff62b823fac3aa459f5c1800",
+  "bytes": 89321,
+  "notes": "Added Insanity Mode with reworked teams for all 18 Type Masters, Elite Four and Champion, smarter battle AI, progressive level caps, move and ability restrictions, evolution eligibility checks and anti-exploit measures. Updated Hard Mode to restrict the Move Relearner to level-appropriate moves. Fixed and completely reworked Pickup with 67 obtainable items across 10 level brackets."
 }
