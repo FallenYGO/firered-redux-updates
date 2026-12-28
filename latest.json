@@ -54,12 +54,21 @@
       "sha256": "417b451845732d5966a67137cf90f8963fa4ef57f15ded2a2b42ab4b1d11f4b1",
       "bytes": 484379,
       "notes": "Added the Infinite PokeBall from Nurse Joy with unlimited uses and an Ultra Ball's catch rate, Type Master team previews and lead selection, Multi EXP Panel, bulk item usage, selectable Rare Candy levels, improved PC storage and categorized shops. Choose from 58 trainers with animated throws and 26 customizable shiny icons. Improved Raid HUD readability, fixed duplicate level indicators and corrected overlapping held-item icons."
+    },
+    {
+      "engine": "epoch-v21.1",
+      "from": "1.0.6",
+      "version": "1.0.7",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.7/Epoch-1.0.6-to-1.0.7.zip",
+      "sha256": "509083da675c0a2b5b0daa350c163d9eede2512d68bf43cd06a7982159374064",
+      "bytes": 179271,
+      "notes": "Added Team Preview for trainer battles, including Insanity! View both teams, check your Pokémon's moves, stats, abilities and held items, and choose your battle order. Added automatic controller and keyboard prompts."
     }
   ],
-  "from": "1.0.6",
-  "version": "1.0.7",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.7/Epoch-1.0.6-to-1.0.7.zip",
-  "sha256": "509083da675c0a2b5b0daa350c163d9eede2512d68bf43cd06a7982159374064",
-  "bytes": 179271,
-  "notes": "Added Team Preview for trainer battles, including Insanity! View both teams, check your Pokémon's moves, stats, abilities and held items, and choose your battle order. Added automatic controller and keyboard prompts."
+  "from": "1.0.7",
+  "version": "1.0.8",
+  "patch_url": "https://raw.githubusercontent.com/FallenYGO/firered-redux-updates/f80f73c9e81b1df016d010608c0833230f2cdfb3/patches/Epoch-1.0.7-to-1.0.8.zip",
+  "sha256": "1e12d18d314adaff48e29260a71d879ff0d0dd90ffc84a6857aa30c1a2a1195d",
+  "bytes": 9703,
+  "notes": "Improved Move Info in Singles: color-coded type effectiveness and exact matchup multipliers using Epoch's custom type chart. Immunities are shown in solid black, and status moves have no matchup label. Added a first-use Move Info hint with the player's keyboard or controller binding. No balance changes."
 }
