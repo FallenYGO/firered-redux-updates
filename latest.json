@@ -36,12 +36,21 @@
       "sha256": "a3d4a14a7168a5a8b1d78052abecd4033e3e10af8b078ec2b9e882758bf08188",
       "bytes": 50077188,
       "notes": "Added Max Raid Battles and postgame Dynamax Adventures, new Legendary battle introductions and extended HP bars, Moltres on Victory Road, an optional Raid-style battle HUD, 792 selectable trainer entries, expanded Pokémon Summary pages for Mega Evolution, Z-Moves, Dynamax and Terastallization, improved outdoor lighting and various battle system compatibility updates."
+    },
+    {
+      "engine": "epoch-v21.1",
+      "from": "1.0.4",
+      "version": "1.0.5",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.5/Epoch-1.0.4-to-1.0.5.zip",
+      "sha256": "295909c24ffe4c62625dba930777f2087722bb531cb146a85b1912e5ac4625dd",
+      "bytes": 13944,
+      "notes": "Fixed the missing Battle HUD option in the Options menu and restored the updated Z-Move and Terastallization summary pages, including Z-Move power comparisons, Z-Status bonuses and offensive and defensive Tera matchups."
     }
   ],
-  "from": "1.0.4",
-  "version": "1.0.5",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.5/Epoch-1.0.4-to-1.0.5.zip",
-  "sha256": "295909c24ffe4c62625dba930777f2087722bb531cb146a85b1912e5ac4625dd",
-  "bytes": 13944,
-  "notes": "Fixed the missing Battle HUD option in the Options menu and restored the updated Z-Move and Terastallization summary pages, including Z-Move power comparisons, Z-Status bonuses and offensive and defensive Tera matchups."
+  "from": "1.0.5",
+  "version": "1.0.6",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.6/Epoch-1.0.5-to-1.0.6.zip",
+  "sha256": "417b451845732d5966a67137cf90f8963fa4ef57f15ded2a2b42ab4b1d11f4b1",
+  "bytes": 484379,
+  "notes": "Added the Infinite PokeBall from Nurse Joy with unlimited uses and an Ultra Ball's catch rate, Type Master team previews and lead selection, Multi EXP Panel, bulk item usage, selectable Rare Candy levels, improved PC storage and categorized shops. Choose from 58 trainers with animated throws and 26 customizable shiny icons. Improved Raid HUD readability, fixed duplicate level indicators and corrected overlapping held-item icons."
 }
