@@ -45,12 +45,21 @@
       "sha256": "295909c24ffe4c62625dba930777f2087722bb531cb146a85b1912e5ac4625dd",
       "bytes": 13944,
       "notes": "Fixed the missing Battle HUD option in the Options menu and restored the updated Z-Move and Terastallization summary pages, including Z-Move power comparisons, Z-Status bonuses and offensive and defensive Tera matchups."
+    },
+    {
+      "engine": "epoch-v21.1",
+      "from": "1.0.5",
+      "version": "1.0.6",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.6/Epoch-1.0.5-to-1.0.6.zip",
+      "sha256": "417b451845732d5966a67137cf90f8963fa4ef57f15ded2a2b42ab4b1d11f4b1",
+      "bytes": 484379,
+      "notes": "Added the Infinite PokeBall from Nurse Joy with unlimited uses and an Ultra Ball's catch rate, Type Master team previews and lead selection, Multi EXP Panel, bulk item usage, selectable Rare Candy levels, improved PC storage and categorized shops. Choose from 58 trainers with animated throws and 26 customizable shiny icons. Improved Raid HUD readability, fixed duplicate level indicators and corrected overlapping held-item icons."
     }
   ],
-  "from": "1.0.5",
-  "version": "1.0.6",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.6/Epoch-1.0.5-to-1.0.6.zip",
-  "sha256": "417b451845732d5966a67137cf90f8963fa4ef57f15ded2a2b42ab4b1d11f4b1",
-  "bytes": 484379,
-  "notes": "Added the Infinite PokeBall from Nurse Joy with unlimited uses and an Ultra Ball's catch rate, Type Master team previews and lead selection, Multi EXP Panel, bulk item usage, selectable Rare Candy levels, improved PC storage and categorized shops. Choose from 58 trainers with animated throws and 26 customizable shiny icons. Improved Raid HUD readability, fixed duplicate level indicators and corrected overlapping held-item icons."
+  "from": "1.0.6",
+  "version": "1.0.7",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.7/Epoch-1.0.6-to-1.0.7.zip",
+  "sha256": "509083da675c0a2b5b0daa350c163d9eede2512d68bf43cd06a7982159374064",
+  "bytes": 179271,
+  "notes": "Added Team Preview for trainer battles, including Insanity! View both teams, check your Pokémon's moves, stats, abilities and held items, and choose your battle order. Added automatic controller and keyboard prompts."
 }
