@@ -72,12 +72,21 @@
       "sha256": "1e12d18d314adaff48e29260a71d879ff0d0dd90ffc84a6857aa30c1a2a1195d",
       "bytes": 9703,
       "notes": "Improved Move Info in Singles: color-coded type effectiveness and exact matchup multipliers using Epoch's custom type chart. Immunities are shown in solid black, and status moves have no matchup label. Added a first-use Move Info hint with the player's keyboard or controller binding. No balance changes."
+    },
+    {
+      "engine": "epoch-v21.1",
+      "from": "1.0.8",
+      "version": "1.0.9",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.9/Epoch-1.0.8-to-1.0.9.zip",
+      "sha256": "28a88f259030f34f10bdaf9926790d4f379115dad29d81d52d27cf9a91a3718b",
+      "bytes": 1063777,
+      "notes": "Added unique VS screens, themed battle arenas and animated trainer introductions for all 18 Type Masters. Updated the 10 original Type Masters with recolored trainer sprites. Improved Team Preview transitions, added a pulsing Standing By animation, fixed cursor positioning and duplicate selections, and enabled individual selection undo after Auto Fill. No gameplay or balance changes."
     }
   ],
-  "from": "1.0.8",
-  "version": "1.0.9",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.9/Epoch-1.0.8-to-1.0.9.zip",
-  "sha256": "28a88f259030f34f10bdaf9926790d4f379115dad29d81d52d27cf9a91a3718b",
-  "bytes": 1063777,
-  "notes": "Added unique VS screens, themed battle arenas and animated trainer introductions for all 18 Type Masters. Updated the 10 original Type Masters with recolored trainer sprites. Improved Team Preview transitions, added a pulsing Standing By animation, fixed cursor positioning and duplicate selections, and enabled individual selection undo after Auto Fill. No gameplay or balance changes."
+  "from": "1.0.9",
+  "version": "1.0.10",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.10/Epoch-1.0.9-to-1.0.10.zip",
+  "sha256": "1aef7fd6af77522ba7161d527c0016bba49508b7c260113ae223a7956039baae",
+  "bytes": 3729,
+  "notes": "Fixed an issue where some players missed the initial character creation options. Affected players can now recover their Trainer, soundtrack, difficulty, Bag and PC choices without restarting their game or losing progress. Players who already completed character creation are unaffected."
 }
