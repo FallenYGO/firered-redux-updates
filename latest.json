@@ -90,12 +90,21 @@
       "sha256": "1aef7fd6af77522ba7161d527c0016bba49508b7c260113ae223a7956039baae",
       "bytes": 3729,
       "notes": "Fixed an issue where some players missed the initial character creation options. Affected players can now recover their Trainer, soundtrack, difficulty, Bag and PC choices without restarting their game or losing progress. Players who already completed character creation are unaffected."
+    },
+    {
+      "engine": "epoch-v21.1",
+      "from": "1.0.10",
+      "version": "1.0.11",
+      "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.11/Epoch-1.0.10-to-1.0.11.zip",
+      "sha256": "798e7a6d365de968a8af2defd0e3e204c6b4957e760d4a8218b0bb0b5e237723",
+      "bytes": 21007234,
+      "notes": "Choose Spotlight, Trainer Lineup or Resonance Grid in Options \u003e Party Layout. Preview your team, then take your layout into battle with new Type Resonance animations and a compact Triples HUD."
     }
   ],
-  "from": "1.0.10",
-  "version": "1.0.11",
-  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.11/Epoch-1.0.10-to-1.0.11.zip",
-  "sha256": "798e7a6d365de968a8af2defd0e3e204c6b4957e760d4a8218b0bb0b5e237723",
-  "bytes": 21007234,
-  "notes": "Choose Spotlight, Trainer Lineup or Resonance Grid in Options \u003e Party Layout. Preview your team, then take your layout into battle with new Type Resonance animations and a compact Triples HUD."
+  "from": "1.0.11",
+  "version": "1.0.12",
+  "patch_url": "https://github.com/FallenYGO/firered-redux-updates/releases/download/epoch-v1.0.12/Epoch-1.0.11-to-1.0.12.zip",
+  "sha256": "5bb559196e1887d58dda55bd6b59b9088168261c71ac649fa39becbef779d78d",
+  "bytes": 217063,
+  "notes": "fixed some missing Restored missing menu icons and backgrounds. Fixed a potential Type Resonance animation crash caused by a missing graphic in the previous update. Existing saves remain compatible."
 }
